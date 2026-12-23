@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刘轩宇｜数据分析作品集</title>
+<meta name="description" content="刘轩宇（UC San Diego 经济学，2027 届）的数据分析与商业分析作品集：GrowthIQ、HuajuIQ、网易云音乐、元气森林、小米汽车等项目。">
+<style>
+  :root {
+    --bg: #f7f8fa; --card: #ffffff; --text: #191919; --muted: #5f6368; --line: #e3e6ea;
+    --accent: #1f6fd1; --accent-soft: #eaf2fd; --tag: #f1f3f5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #15171a; --card: #1e2125; --text: #eceff1; --muted: #a3a9b0; --line: #30353b;
+            --accent: #5aa0ff; --accent-soft: #1d2a3a; --tag: #2a2e33; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+         background: var(--bg); color: var(--text); line-height: 1.65; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 20px 64px; }
+  header { margin-bottom: 36px; }
+  .kicker { color: var(--accent); font-weight: 700; font-size: 14px; letter-spacing: .5px; }
+  h1 { font-size: 34px; line-height: 1.25; margin: 6px 0 10px; }
+  .intro { color: var(--muted); max-width: 760px; font-size: 16px; }
+  .links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 10px; }
+  .btn { display: inline-flex; align-items: center; gap: 6px; padding: 8px 14px; border-radius: 8px;
+         border: 1px solid var(--line); background: var(--card); color: var(--text); text-decoration: none; font-size: 14px; }
+  .btn:hover { border-color: var(--accent); color: var(--accent); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn.primary:hover { opacity: .9; color: #fff; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 28px; }
+  .stat { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; }
+  .stat b { display: block; font-size: 24px; line-height: 1.2; }
+  .stat span { color: var(--muted); font-size: 13px; }
+  h2 { font-size: 22px; margin: 44px 0 6px; }
+  .sub { color: var(--muted); font-size: 14px; margin-bottom: 16px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 18px 16px;
+          display: flex; flex-direction: column; }
+  .card:hover { border-color: var(--accent); }
+  .role { font-size: 12.5px; color: var(--accent); font-weight: 700; }
+  .card h3 { font-size: 17px; line-height: 1.4; margin: 4px 0 8px; }
+  .card p { color: var(--muted); font-size: 14px; flex: 1; }
+  .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0; }
+  .tags span { background: var(--tag); border-radius: 5px; padding: 2px 8px; font-size: 12px; color: var(--muted); }
+  .card .actions { display: flex; flex-wrap: wrap; gap: 8px; }
+  .card .actions a { font-size: 13.5px; color: var(--accent); text-decoration: none; font-weight: 600; }
+  .card .actions a:hover { text-decoration: underline; }
+  .card .actions a + a::before { content: "·"; color: var(--muted); margin-right: 8px; font-weight: 400; }
+  .badge { display: inline-block; font-size: 11.5px; border-radius: 4px; padding: 1px 6px; margin-left: 6px;
+           background: var(--accent-soft); color: var(--accent); vertical-align: 2px; font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; background: var(--card); border: 1px solid var(--line);
+          border-radius: 10px; overflow: hidden; font-size: 14px; }
+  th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  tr:last-child td { border-bottom: none; }
+  td a { color: var(--accent); text-decoration: none; font-weight: 600; white-space: nowrap; }
+  footer { margin-top: 48px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 18px; }
+  @media (max-width: 720px) {
+    h1 { font-size: 26px; } .stats { grid-template-columns: repeat(2, 1fr); }
+    th:nth-child(3), td:nth-child(3) { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="kicker">数据分析 / 商业分析 · 2027 届</div>
+  <h1>刘轩宇 Xuanyu Liu｜作品集</h1>
+  <p class="intro">加州大学圣地亚哥分校（UC San Diego）经济学学士，预计 2027 年 3 月毕业。用 SQL 和 Python 把业务问题拆成数据问题：搭建指标体系，做漏斗、留存、分群分析，设计和评估 A/B 实验，并把结论落到可执行的业务建议上。</p>
+  <div class="links">
+    <a class="btn primary" href="mailto:xul035@126.com">✉ xul035@126.com</a>
+    <a class="btn" href="https://github.com/xul054-collab">GitHub 主页</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><b>430 万</b><span>条 GA4 电商事件，BigQuery 星型建模</span></div>
+    <div class="stat"><b>140 万</b><span>用户随机广告实验，AIPW 估计增量</span></div>
+    <div class="stat"><b>34.4 万</b><span>条门店经营数据，完成企业试点</span></div>
+    <div class="stat"><b>PL-300</b><span>微软 Power BI 数据分析师认证</span></div>
+  </div>
+</header>
+
+<h2>核心项目</h2>
+<p class="sub">每个项目都有可复现的代码、数据和在线版本。</p>
+<div class="grid">
+
+  <div class="card">
+    <div class="role">用户增长 · 实验分析</div>
+    <h3>GrowthIQ：电商漏斗、留存与广告实验评估</h3>
+    <p>Google Merchandise Store 430 万条 GA4 事件 + Criteo 约 140 万用户随机实验：严格顺序漏斗、Cohort 留存、复购口径、RFM 分群；SRM 检验、AIPW 双重稳健估计与 Uplift 定向。</p>
+    <div class="tags"><span>BigQuery SQL</span><span>Power BI</span><span>A/B 实验</span><span>因果推断</span><span>LightGBM</span></div>
+    <div class="actions"><a href="https://xul054-collab.github.io/GrowthIQ/">在线报告</a><a href="https://github.com/xul054-collab/GrowthIQ">代码</a></div>
+  </div>
+
+  <div class="card">
+    <div class="role">经营分析 · 数据产品</div>
+    <h3>HuajuIQ：连锁门店经营诊断与 AI 分析平台</h3>
+    <p>整合多系统收银、批发与经营报表数据，对账口径核对、利润拆解与异常预警；做成可上线使用的看板，AI 问答只通过受控 SQL 工具取数。演示版使用模拟数据。</p>
+    <div class="tags"><span>Python</span><span>SQLite / PostgreSQL</span><span>Streamlit</span><span>异常检测</span><span>AI 问答</span></div>
+    <div class="actions"><a href="https://huajuiq-demo.streamlit.app">演示网站</a><a href="https://github.com/xul054-collab/HuajuIQ">代码</a></div>
+  </div>
+
+  <div class="card">
+    <div class="role">数据分析师 · 网易<span class="badge">新</span></div>
+    <h3>网易云音乐：会员增长的拆解、诊断与分析体系</h3>
+    <p>用公开财报做收入与营业利润归因；搭建三层指标体系与监控规则，设计续费 Cohort、开通漏斗、用户分群、AI 功能 A/B 实验和 Text-to-SQL 取数流程。</p>
+    <div class="tags"><span>SQL 归因</span><span>指标体系</span><span>实验设计</span><span>Text-to-SQL</span></div>
+    <div class="actions"><a href="https://xul054-collab.github.io/Wangyi/">网页版</a><a href="https://xul054-collab.github.io/Wangyi/portfolio.pdf">PDF</a><a href="https://github.com/xul054-collab/Wangyi">代码</a></div>
+  </div>
+
+  <div class="card">
+    <div class="role">数据分析师 · 元气森林<span class="badge">新</span></div>
+    <h3>元气森林：品类增长与终端动销分析</h3>
+    <p>饮料行业从“铺货”转向“单店动销”：行业大盘、品类表现、渠道与竞品对标，以及门店动销指标体系、预警 SQL 和三层 BI 看板设计。</p>
+    <div class="tags"><span>SQL 窗口函数</span><span>快消渠道</span><span>BI 看板设计</span></div>
+    <div class="actions"><a href="https://xul054-collab.github.io/Yuanqi/">网页版</a><a href="https://xul054-collab.github.io/Yuanqi/portfolio.pdf">PDF</a><a href="https://github.com/xul054-collab/Yuanqi">代码</a></div>
+  </div>
+
+  <div class="card">
+    <div class="role">海外市场分析 · 小米汽车</div>
+    <h3>小米汽车欧洲市场进入评估</h3>
+    <p>德国、瑞典、西班牙、意大利四国纯电市场容量、补贴与反补贴税情景、竞品价格对标，做销量情景预测和进入优先级评分。</p>
+    <div class="tags"><span>SQLite</span><span>加权评分模型</span><span>情景预测</span></div>
+    <div class="actions"><a href="https://xul054-collab.github.io/XiaomiEV-EU-Entry/">在线报告</a><a href="pdfs/xiaomi-ev-europe-entry.pdf">PDF</a><a href="https://github.com/xul054-collab/XiaomiEV-EU-Entry">代码</a></div>
+  </div>
+
+  <div class="card">
+    <div class="role">商业分析 · 新业务评估</div>
+    <h3>萝卜快跑海外扩张可行性分析</h3>
+    <p>用公开数据搭建 Robotaxi 单车经济模型，测算迪拜、阿布扎比、香港的盈亏平衡单量与回本周期，结合监管、竞争、渠道评分给出投放优先级。</p>
+    <div class="tags"><span>单车经济模型</span><span>敏感性分析</span><span>市场评分</span></div>
+    <div class="actions"><a href="pdfs/apollo-go-overseas-business-analysis.pdf">PDF</a></div>
+  </div>
+
+</div>
+
+<h2>按岗位定制的作品集</h2>
+<p class="sub">在 GrowthIQ、HuajuIQ 的基础上，针对不同岗位补充了专题研究。专题中的方案与参数均为基于公开信息的独立研究或模拟值。</p>
+<table>
+  <tr><th>岗位方向</th><th>作品集</th><th>岗位专题</th><th></th></tr>
+  <tr><td>数据分析师</td><td>阿里巴巴数据分析师作品集</td><td>阿里健康用户分析、园区经营分析的方法迁移设想</td><td><a href="pdfs/alibaba-data-analyst.pdf">PDF</a></td></tr>
+  <tr><td>AI 数据分析工程师</td><td>小红书 AI 数据产品与智能分析</td><td>AI 助手 56 题评测集、能力边界、数据分析 Copilot 概念</td><td><a href="pdfs/xiaohongshu-ai-data-product.pdf">PDF</a></td></tr>
+  <tr><td>数据科学</td><td>小红书 数据科学与增长策略</td><td>内容种草双链路指标、广告增量实验设计</td><td><a href="pdfs/xiaohongshu-data-science-growth.pdf">PDF</a></td></tr>
+  <tr><td>用户增长</td><td>小红书 增长分析与 AI 原生实践</td><td>增长机会地图、沉睡用户召回实验</td><td><a href="pdfs/xiaohongshu-user-growth.pdf">PDF</a></td></tr>
+  <tr><td>增长策略产品经理</td><td>哔哩哔哩 增长策略与产品实践</td><td>用户全生命周期增长地图、push 唤端实验</td><td><a href="pdfs/bilibili-growth-strategy-pm.pdf">PDF</a></td></tr>
+  <tr><td>财务结算与分析</td><td>哔哩哔哩 财务结算与经营分析</td><td>游戏渠道结算对账（Excel）、B 站公开财报分析</td><td><a href="pdfs/bilibili-finance-settlement.pdf">PDF</a></td></tr>
+  <tr><td>AI 商业化策略</td><td>阶跃星辰 AI 终端商业化策略</td><td>竞品定价研究、订阅单位经济模型、试用时长实验</td><td><a href="pdfs/stepfun-ai-monetization.pdf">PDF</a></td></tr>
+</table>
+
+<footer>
+  以上均为个人独立项目与研究，与文中提到的公司无雇佣或合作关系；公司相关内容基于公开信息，未使用任何内部数据。HuajuIQ 的真实企业数据仅在本地处理，作品中不展示任何真实数值。开发中使用 Claude、Codex 等 AI 工具辅助编码，问题定义、分析设计与结果核对由本人完成。<br>
+  最后更新：2026 年 12 月
+</footer>
+
+</div>
+</body>
+</html>
